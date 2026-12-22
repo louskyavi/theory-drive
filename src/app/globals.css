@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Heebo', 'Rubik', system-ui, -apple-system, sans-serif;
+  direction: rtl;
+}
+
+/* Duolingo/Linear high contrast card utility */
+.card-duo {
+  background-color: #ffffff;
+  border-width: 2px;
+  border-color: #e2e8f0;
+  border-radius: 1rem;
+  box-shadow: 0 4px 0 0 #cbd5e1;
+  transition: all 0.15s ease-in-out;
+}
+
+.card-duo:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 0 #cbd5e1;
+}
+
+.btn-duo-primary {
+  background-color: #10b981;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 0 0 #047857;
+  transition: all 0.1s ease;
+}
+
+.btn-duo-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 0 #047857;
+}
+
+.btn-duo-rose {
+  background-color: #f43f5e;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 0 0 #be123c;
+  transition: all 0.1s ease;
+}
+
+.btn-duo-rose:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 0 #be123c;
+}

@@ -1,0 +1,4 @@
+src/data/questions.json
+public/data/
+.next/
+node_modules/
